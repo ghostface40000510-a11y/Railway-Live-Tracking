@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1118">
+  <title>Railway Live</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">▰</span> RAILWAY <b>LIVE</b></a>
+    <div class="top-right"><span class="live-dot"></span><span id="connection">VERBINDE...</span></div>
+  </header>
+
+  <main class="layout">
+    <section class="map-panel">
+      <div class="panel-heading">
+        <div><p class="eyebrow">NETZÜBERSICHT</p><h1>Streckenkarte</h1></div>
+        <span class="map-tag">ROBLOX NETWORK</span>
+      </div>
+      <div class="map-wrap">
+        <svg id="map" viewBox="0 0 1000 650" role="img" aria-label="Karte der Roblox-Bahnstrecke">
+          <defs>
+            <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+              <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1b2a36" stroke-width="1"/>
+            </pattern>
+            <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <rect width="1000" height="650" fill="url(#grid)"/>
+          <g id="tracks"></g>
+          <g id="stations"></g>
+          <g id="trains"></g>
+        </svg>
+        <div class="map-legend"><span><i class="legend-line"></i> Strecke</span><span><i class="legend-station"></i> Bahnhof</span><span><i class="legend-train"></i> Zug</span></div>
+      </div>
+      <div class="map-footer"><span>Positionen werden automatisch aktualisiert</span><span id="last-update">Noch keine Daten</span></div>
+    </section>
+
+    <aside class="sidebar">
+      <section class="stats">
+        <div class="stat-card"><span>ALLE ZÜGE</span><strong id="total-count">0</strong><small>registriert</small></div>
+        <div class="stat-card"><span>ONLINE</span><strong id="online-count" class="green">0</strong><small>live verbunden</small></div>
+      </section>
+      <section class="list-panel">
+        <div class="section-title"><div><p class="eyebrow">FLOTTE</p><h2>Zugübersicht</h2></div><span class="count-pill" id="list-count">0</span></div>
+        <div id="train-list" class="train-list"><div class="empty">Warte auf Zugpositionen…</div></div>
+      </section>
+      <section class="info-panel">
+        <p class="eyebrow">SYSTEMSTATUS</p>
+        <div class="status-row"><span>Datenbank</span><b id="db-status">Prüfe…</b></div>
+        <div class="status-row"><span>Aktualisierung</span><b>2 Sekunden</b></div>
+        <div class="status-row"><span>Kartentyp</span><b>Roblox X / Z</b></div>
+      </section>
+    </aside>
+  </main>
+  <footer>RAILWAY LIVE <span>Community train tracking</span></footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
