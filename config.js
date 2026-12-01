@@ -2,8 +2,8 @@
 // Der anon/publishable Key darf in der Website verwendet werden.
 // NIEMALS den service_role Key hier eintragen!
 window.TRACKING_CONFIG = {
-  SUPABASE_URL: "https://DEIN-PROJEKT.supabase.co",
-  SUPABASE_ANON_KEY: "DEIN_SUPABASE_ANON_ODER_PUBLISHABLE_KEY",
+  SUPABASE_URL: "https://fghydrwosrhdxpuujxtx.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_xlFAPYocdRv7Ba8vdlWy1w_z9LQXyOK",
 
   // Ersetze diese Beispielgrenzen mit den X/Z-Grenzen deiner Roblox-Strecke.
   WORLD_BOUNDS: {
